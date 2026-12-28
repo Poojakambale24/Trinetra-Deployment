@@ -16,7 +16,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
 RUNTIME = ROOT / "model-runtime"
-PORT = int(os.environ.get("TRINETRA_PORT", "5500"))
+PORT = int(os.environ.get("PORT", os.environ.get("TRINETRA_PORT", "5500")))
 MAX_ROWS = 10000
 IDS = ["PatchAD_fixed_primary", "DTAAD_adaptive_primary",
        "Statistical_fixed_reference", "IF_primary_budget_reference"]
@@ -144,8 +144,12 @@ class Models:
 class Handler(SimpleHTTPRequestHandler):
     models = None
 
-    def allowed_host(self):
-        return self.headers.get("Host", "") in (f"127.0.0.1:{PORT}", f"localhost:{PORT}")
+   def allowed_host(self):
+    hosts = {f"127.0.0.1:{PORT}", f"localhost:{PORT}"}
+    render_host = os.environ.get("RENDER_EXTERNAL_HOSTNAME")
+    if render_host:
+        hosts.add(render_host)
+    return self.headers.get("Host", "") in hosts
 
     def reply(self, status, payload):
         data = json.dumps(payload, allow_nan=False, separators=(",", ":")).encode()
@@ -182,10 +186,15 @@ class Handler(SimpleHTTPRequestHandler):
         if not self.allowed_host() or self.path != "/api/analyze":
             return self.reply(403, {"error": "Local access only."})
         origin = self.headers.get("Origin")
-        if origin and origin not in (f"http://127.0.0.1:{PORT}", f"http://localhost:{PORT}"):
-            return self.reply(403, {"error": "Invalid origin."})
-        if self.headers.get_content_type() != "application/json":
-            return self.reply(415, {"error": "JSON required."})
+allowed_origins = {
+    f"http://127.0.0.1:{PORT}",
+    f"http://localhost:{PORT}"
+}
+render_host = os.environ.get("RENDER_EXTERNAL_HOSTNAME")
+if render_host:
+    allowed_origins.add(f"https://{render_host}")
+if origin and origin not in allowed_origins:
+    return self.reply(403, {"error": "Invalid origin."})
         try:
             size = int(self.headers.get("Content-Length", "0"))
             if not 0 < size <= 3_000_000:
@@ -207,7 +216,7 @@ class Handler(SimpleHTTPRequestHandler):
 def main():
     print("Loading trained Trinetra models on CPU...", flush=True)
     Handler.models = Models()
-    with ThreadingHTTPServer(("127.0.0.1", PORT), partial(Handler, directory=str(ROOT))) as server:
+    with ThreadingHTTPServer(("0.0.0.0", PORT), partial(Handler, directory=str(ROOT))) as server:
         url = f"http://127.0.0.1:{PORT}/dashboard.html#replay"
         print(f"Ready at {url}", flush=True)
         if "--open" in sys.argv:
