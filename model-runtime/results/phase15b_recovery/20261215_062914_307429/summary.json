@@ -1,0 +1,58 @@
+{
+  "old_common_windows": 64948,
+  "added_operational_windows": 1332,
+  "operational_events": 6,
+  "operational_covered": 6,
+  "calibration_normal_windows": 11042,
+  "evaluation_normal_windows": 18758,
+  "score_reproduction": {
+    "DTAAD": {
+      "compared": 64948,
+      "mismatches": 90,
+      "max_absolute_difference": 0.00013845088212738332
+    },
+    "PatchAD": {
+      "compared": 64948,
+      "mismatches": 0,
+      "max_absolute_difference": 1.347728249001534e-07
+    }
+  },
+  "targeted_replay": {
+    "discrepant_common_rows_replayed": 90,
+    "new_operational_rows_replayed": 1332,
+    "discrepant_rows_with_changed_batch_membership": 90,
+    "old_batch_windows_replayed": 120,
+    "corrected_batch_windows_replayed": 1580,
+    "current_checkpoint_sha256": {
+      "results/phase11a/advanced_optimization/V4_H5_MSE/model.pt": "094e344bc56d5abb9e6dd12db8f96aef9a4c243e95ebaebe9761b0a85bd785a8",
+      "results/phase11b/training_optimization/P5_DENOISING/model.pt": "3deb90813ec4cc08e093085cc9abbc4140f5e0cfaa64db70b79b059cb4e71b5f"
+    },
+    "source_hashes": {
+      "11A2_dtaad_model.py": "6f1fd0c624831bb465a42bf1144bc8ea2a7126a85672a187a0d0954a7f355fcf",
+      "11A6_dtaad_advanced_optimization.py": "b503eca667ca8ec02fb6c0da67562a013452fab1624362de5d15e7bcc2071c5b",
+      "11B2_patchad_model.py": "5f9669775c2737c038786737eabaf21648b7052a409ca5ccbbb1b9200c4980bc",
+      "11B3_patchad_training_optimization.py": "c1ef696c6bf229c557c57afd0028e7d8ca0c5e6232fa43589dd08052e9e01a31",
+      "13C_rolling_latency.py": "5fc771b7c80cadbcb65c185255b78dbddee9ee934bb7da8ea8f2463ee8bc2cd7"
+    },
+    "torch_version": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "input_sha256": {
+    "new_scores": "081ee9cd58796e37a40beeb77ed0dbfa636df75c428703e79b90fbc88c1880af",
+    "new_inventory": "03bac5709985fb875a063fe79103d688d968ea85fbc73e07febc5ffe443284d6",
+    "statistical_reference": "426bb071ca734a6c483721eb0842be68720541bd8a199cf26f9d02fa433c607d",
+    "old_scores": "f56625bb1bd7d810f9e8672f27a8866c47f564f42f8ca7c39d395a50136ccbcd",
+    "old_inventory": "03bac5709985fb875a063fe79103d688d968ea85fbc73e07febc5ffe443284d6"
+  },
+  "status": "PHASE15B_TARGETED_RECOVERY_COMPLETED",
+  "score_configurations": 84,
+  "source_cache": "results/phase15b/20261210_131911_732214",
+  "runtime_seconds": 19.747821720000047,
+  "limitations": [
+    "Validation-only exploratory scoring; no final policy chosen.",
+    "Common-score discrepancies and added operational windows independently replayed using original batch layouts. Other score variants on unchanged windows were not independently rescored.",
+    "Separate curated traces, not a continuous live stream.",
+    "No independent test or benchmark-superiority claim.",
+    "Original run and checkpoint files were not modified."
+  ]
+}

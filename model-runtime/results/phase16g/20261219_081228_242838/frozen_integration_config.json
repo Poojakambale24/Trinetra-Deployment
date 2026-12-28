@@ -1,0 +1,57 @@
+{
+  "status": "EXISTING_VALIDATION_CLASSIFIER_LOCKED",
+  "classifier_sha256": "180caed92405413453f00590a2c6d2c29f5b59df996d1a7c32ff83ead1c8df4b",
+  "source_sha256": "8472a6e454b1ebcc9e95a64d4ecdf9b760cf835e326a2a9ce6cfd983bea2a550",
+  "feature_names_sha256": "73885ea22b5d9255af8ee56cee7a03880d271dbd310726a4f8a92ef8d56b93a6",
+  "classification_summary_sha256": "148757ca4b1de90ccfb26e00b36cde88109dc6efa2792e27956f25d74a8ec855",
+  "audit_run": "results/phase14b/20261210_125636_770605",
+  "confidence_threshold": 0.9499999999999998,
+  "detector_run": "results/phase16b/20261219_073155_611904",
+  "detector_plan_sha256": "500218ae65835cf90fd653f751ed614c094f9f24390d73148d4eda3ba503ecb7",
+  "policy_ids": [
+    "DTAAD_fixed_reference",
+    "DTAAD_adaptive_primary",
+    "DTAAD_long_ablation",
+    "DTAAD_recall_reference",
+    "PatchAD_fixed_primary",
+    "PatchAD_short_ablation",
+    "PatchAD_long_ablation",
+    "PatchAD_latency_reference",
+    "PatchAD_pure_reference",
+    "Statistical_fixed_reference",
+    "Statistical_long_ablation",
+    "IF_primary_budget_reference",
+    "IF_recall_reference",
+    "IF_high_recall_reference"
+  ],
+  "primary_ids": [
+    "IF_primary_budget_reference",
+    "DTAAD_adaptive_primary",
+    "PatchAD_fixed_primary",
+    "Statistical_fixed_reference"
+  ],
+  "retrospective_detector_run": "results/phase16f/20261219_080921_714096",
+  "retrospective_policy_lock_sha256": "78beda3b8bbb5161c839897bec705b49fc5373e2a1be76f39cc2438cf10ae8de",
+  "retrospective_policy_ids": [
+    "IF_centered_q05",
+    "IF_centered_q01",
+    "DTAAD_centered_q05",
+    "DTAAD_centered_shift_hybrid_q01",
+    "PatchAD_centered_q05",
+    "PatchAD_centered_q01",
+    "Statistical_shift_q01"
+  ],
+  "retrospective_primary_ids": [
+    "DTAAD_centered_q05",
+    "IF_centered_q05",
+    "PatchAD_centered_q05",
+    "Statistical_shift_q01"
+  ],
+  "classifier_input": "Original uncentered 20-step windows for both detector tracks; classifier trained on original features.",
+  "evidence_tracks": {
+    "original": "Phase 16B predeclared detection policies; frozen classifier evaluation",
+    "retrospective": "Phase 16F post-test diagnostic follow-up; not independent"
+  },
+  "rule": "No detector alert: no alert. Alert: XGBoost predicted pattern if max uncalibrated score >= archived threshold; otherwise uncertain.",
+  "notes": "No test retraining, threshold adjustment, or selection of a best test policy."
+}

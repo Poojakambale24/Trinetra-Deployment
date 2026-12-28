@@ -1,0 +1,37 @@
+@import url("../brand.css");
+:root{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark;--bg:#07111f;--surface:#101e30;--line:#263c53;--text:#e5effa;--muted:#a5b8cd;--cyan:#49d6e9;--amber:#e9b55b;--red:#fb7185}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-size:15px;line-height:1.55}
+a{color:var(--cyan)}button,select,input{font:inherit}button,select{cursor:pointer}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.site-header{background:#0b1728;border-bottom:1px solid var(--line)}
+.header-inner{max-width:1500px;margin:auto;padding:14px clamp(16px,3vw,40px);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a,button,select{border:1px solid var(--line);border-radius:9px;background:#13243a;color:var(--text);padding:8px 13px;text-decoration:none}
+nav a[aria-current=page],nav a:hover,.action:hover,button:hover{border-color:var(--cyan);color:var(--cyan)}
+main{max-width:1500px;margin:auto;padding:clamp(18px,3vw,40px)}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,44px);line-height:1.15}h2{font-size:clamp(19px,2vw,25px);line-height:1.25}
+.page-heading,.monitor-heading{margin-bottom:24px}.page-heading p,.monitor-heading p{color:var(--muted);margin-top:7px}
+.eyebrow{font-size:12px;letter-spacing:.09em;text-transform:uppercase}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2vw,24px);margin-bottom:18px;min-width:0}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}th,td{padding:11px 10px;border-bottom:1px solid var(--line);white-space:nowrap}thead th{color:var(--muted);background:#15283e}th small{display:block;color:var(--muted);font-weight:400;font-size:11px;white-space:normal;max-width:210px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.bars{margin-top:18px}.bar-row{display:grid;grid-template-columns:130px minmax(0,1fr) 60px;gap:10px;align-items:center;margin:12px 0}.bar-row b{text-align:right;font-variant-numeric:tabular-nums}.track{height:14px;background:#1b3046;border-radius:6px;overflow:hidden}.track i{display:block;height:100%;border-radius:6px}
+.monitor-main{padding:0;max-width:none}.monitor-heading{padding:20px clamp(16px,3vw,40px) 0;margin:0}.monitor-heading h1{font-size:clamp(24px,3vw,34px)}
+.demo-frame{display:block;border:0;width:100%;height:1100px}
+.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:10px;top:10px;background:var(--surface);padding:10px;z-index:9}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.header-inner{align-items:flex-start}.bar-row{grid-template-columns:95px minmax(0,1fr) 50px;font-size:13px}}
+.results-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.results-tabs button[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}
+.figure-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.figure-card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0b1728;min-width:0}
+.figure-preview{display:block;width:100%;border:0;border-radius:0;padding:0;background:#fff;cursor:zoom-in}
+.figure-preview img{display:block;width:100%;height:190px;object-fit:contain}
+.figure-copy{padding:14px}.figure-copy h3{font-size:17px;margin:0 0 5px}.figure-copy p,.panel>p{font-size:14px}
+.figure-dialog{width:min(1100px,94vw);max-width:94vw;max-height:92vh;border:1px solid var(--line);border-radius:14px;padding:0;background:var(--surface);color:var(--text)}
+.figure-dialog::backdrop{background:#020711cc}
+.dialog-content{padding:18px;display:grid;gap:12px}.dialog-content img{width:100%;max-height:65vh;object-fit:contain;background:#fff;border-radius:8px}
+@media(max-width:900px){.figure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.figure-grid{grid-template-columns:1fr}.figure-preview img{height:210px}}

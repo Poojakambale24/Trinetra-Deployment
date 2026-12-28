@@ -1,0 +1,4 @@
+.trinetra-symbol{display:block;flex:0 0 52px;width:52px;height:38px;background:#040a1d url("./assets/trinetra-brand.webp") center 22% / 210% auto no-repeat;border-radius:5px}
+.trinetra-brand-text{display:flex;flex-direction:column;align-items:flex-start;gap:2px;line-height:1.15}
+.trinetra-brand-name{display:block;font-size:22px;font-weight:750;line-height:1.12}
+.trinetra-tagline{display:block;font-size:10px;font-weight:550;letter-spacing:.13em;line-height:1.3;opacity:.78;text-transform:uppercase}

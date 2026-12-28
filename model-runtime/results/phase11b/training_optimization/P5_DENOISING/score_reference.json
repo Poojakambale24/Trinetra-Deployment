@@ -1,0 +1,13 @@
+{
+  "discrepancy_mean": 0.0017286374350078413,
+  "discrepancy_max": 0.011986819934099915,
+  "reconstruction_mean": 0.005387878371402622,
+  "reconstruction_max": 0.1816847920417786,
+  "projection_mean": 0.0008304458518978221,
+  "projection_max": 0.011252302490174771,
+  "recent_discrepancy": 0.0017570880125276755,
+  "recent_reconstruction": 0.007383986189961434,
+  "channel_max": 0.0023921261541545408,
+  "scale_disagreement_mean": 0.0004903119464870545,
+  "scale_disagreement_max": 0.0013989530969411147
+}

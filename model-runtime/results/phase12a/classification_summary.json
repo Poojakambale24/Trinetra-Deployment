@@ -1,0 +1,19 @@
+{
+  "phase": "12A",
+  "classifier": "XGBoost",
+  "best_configuration": "C4_REGULARIZED",
+  "configurations_evaluated": 6,
+  "training_anomalies": 1152,
+  "validation_anomalies": 988,
+  "features": 51,
+  "standalone_accuracy": 0.9757085020242915,
+  "standalone_balanced_accuracy": 0.9735853379152348,
+  "standalone_macro_f1": 0.9761341068935314,
+  "confidence_threshold": 0.9499999999999998,
+  "confidence_threshold_status": "coverage_constraint_met",
+  "integrated_evaluations": 7,
+  "probability_calibration_performed": false,
+  "validation_used_for_model_selection": true,
+  "test_data_used": false,
+  "runtime_seconds": 12.848803699947894
+}

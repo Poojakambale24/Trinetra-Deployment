@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050A14">
+  <title>Trinetra | Satellite Security Research</title>
+  <link rel="stylesheet" href="./home.css">
+  <link rel="stylesheet" href="./brand.css">
+  <script src="./home.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#intro">Skip to introduction</a>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="home-header">
+    <a class="home-brand" href="./index.html" aria-label="Trinetra home">
+      <span class="trinetra-symbol" aria-hidden="true"></span>
+      <span class="trinetra-brand-text"><strong class="trinetra-brand-name">Trinetra</strong><span class="trinetra-tagline">Detect the Unseen</span></span>
+    </a>
+    <span class="header-note">Satellite Security Research</span>
+  </header>
+  <main id="intro" class="hero" tabindex="-1">
+    <div class="visual" aria-hidden="true">
+      <video id="orbital-video" muted loop playsinline preload="none" poster="./assets/intro/satellite-poster.webp">
+        <source src="./assets/intro/satellite-motion.mp4" type="video/mp4">
+      </video>
+    </div>
+    <section class="hero-copy" aria-labelledby="intro-title">
+      <p class="eyebrow"><span></span> Adaptive cybersecurity</p>
+      <h1 id="intro-title">Satellite Telemetry <em>Security</em></h1>
+      <p class="description">An intelligent satellite telemetry security platform for anomaly detection, simulated cyberattack classification, and computational performance analysis.</p>
+      <a class="start" href="./dashboard.html#replay">
+        Launch Dashboard
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+      </a>
+
+    </section>
+    <div class="visual-controls">
+      <span class="visual-label"><i></i> Illustrative orbital visualization</span>
+      <button id="motion-toggle" type="button" aria-label="Pause animation" hidden>Pause</button>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "phase": "9A.1",
+  "source": "ESA-AD v2 Mission 1",
+  "channels": [
+    "channel_14",
+    "channel_21",
+    "channel_29"
+  ],
+  "sequence_length": 20,
+  "grid_seconds": 90,
+  "max_observation_age_seconds": 180,
+  "global_event_buffer_hours": 3,
+  "split_purge_hours": 3,
+  "sampling_chunks_per_split": 200,
+  "sampling_chunk_days": 7,
+  "random_seed": 42,
+  "scaler_mean": [
+    0.24514535733633758,
+    0.2514593239009126,
+    0.26596935787588405
+  ],
+  "scaler_scale": [
+    0.05520165912238587,
+    0.056109843102052144,
+    0.05129330488489521
+  ],
+  "split_boundaries": {
+    "train": [
+      "2000-01-01 00:00:06.633000+00:00",
+      "2008-05-26 06:36:02.615400+00:00"
+    ],
+    "validation": [
+      "2008-05-26 12:36:02.615400+00:00",
+      "2011-03-15 01:48:01.276200+00:00"
+    ],
+    "test": [
+      "2011-03-15 07:48:01.276200+00:00",
+      "2013-12-31 23:59:59.937000+00:00"
+    ]
+  },
+  "limitations": [
+    "Normal candidates are not verified clean.",
+    "Selected channels are only a prototype subset.",
+    "Source observation timestamps are not retained.",
+    "Attack and operational event integration pending.",
+    "This is not a final ESA benchmark reproduction.",
+    "This correction removes overlapping saved windows.",
+    "Global resampling-grid consistency is not yet audited.",
+    "Source observation timestamps are not preserved.",
+    "Normal-candidate labels are not verified clean.",
+    "Operational anomaly integration is pending."
+  ],
+  "parent_phase": "9A",
+  "overlap_correction": {
+    "train": {
+      "before": 18947,
+      "after": 18947,
+      "removed": 0,
+      "remaining_overlaps": 0
+    },
+    "validation": {
+      "before": 18618,
+      "after": 17868,
+      "removed": 750,
+      "remaining_overlaps": 0
+    },
+    "test": {
+      "before": 18980,
+      "after": 18262,
+      "removed": 718,
+      "remaining_overlaps": 0
+    }
+  }
+}

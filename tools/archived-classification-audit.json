@@ -1,0 +1,153 @@
+{
+  "note": "Archived post-onset windows. First confirmed means the first alert with a named class. Scores are quantized in the browser bundle.",
+  "detectors": {
+    "PatchAD": {
+      "manipulation": {
+        "events": 300,
+        "missed": 0,
+        "firstAlertNamed": 1,
+        "laterNamed": 284,
+        "neverNamed": 15,
+        "firstNamedCorrect": 282,
+        "firstNamedWrong": 3
+      },
+      "replay": {
+        "events": 300,
+        "missed": 34,
+        "firstAlertNamed": 247,
+        "laterNamed": 9,
+        "neverNamed": 10,
+        "firstNamedCorrect": 254,
+        "firstNamedWrong": 2
+      }
+    },
+    "DTAAD": {
+      "manipulation": {
+        "events": 300,
+        "missed": 0,
+        "firstAlertNamed": 1,
+        "laterNamed": 284,
+        "neverNamed": 15,
+        "firstNamedCorrect": 282,
+        "firstNamedWrong": 3
+      },
+      "replay": {
+        "events": 300,
+        "missed": 16,
+        "firstAlertNamed": 238,
+        "laterNamed": 25,
+        "neverNamed": 21,
+        "firstNamedCorrect": 257,
+        "firstNamedWrong": 6
+      }
+    },
+    "Statistical": {
+      "manipulation": {
+        "events": 300,
+        "missed": 0,
+        "firstAlertNamed": 1,
+        "laterNamed": 284,
+        "neverNamed": 15,
+        "firstNamedCorrect": 282,
+        "firstNamedWrong": 3
+      },
+      "replay": {
+        "events": 300,
+        "missed": 19,
+        "firstAlertNamed": 240,
+        "laterNamed": 21,
+        "neverNamed": 20,
+        "firstNamedCorrect": 260,
+        "firstNamedWrong": 1
+      }
+    },
+    "Isolation Forest": {
+      "manipulation": {
+        "events": 300,
+        "missed": 136,
+        "firstAlertNamed": 28,
+        "laterNamed": 127,
+        "neverNamed": 9,
+        "firstNamedCorrect": 153,
+        "firstNamedWrong": 2
+      },
+      "replay": {
+        "events": 300,
+        "missed": 58,
+        "firstAlertNamed": 232,
+        "laterNamed": 7,
+        "neverNamed": 3,
+        "firstNamedCorrect": 234,
+        "firstNamedWrong": 5
+      }
+    }
+  },
+  "event823": {
+    "PatchAD": {
+      "first": {
+        "window": 12,
+        "ratio": 1.0132,
+        "decision": 4,
+        "top": 2,
+        "score": 0.692
+      },
+      "firstNamed": {
+        "window": 17,
+        "ratio": 1.0666,
+        "decision": 2,
+        "top": 2,
+        "score": 0.987
+      }
+    },
+    "DTAAD": {
+      "first": {
+        "window": 12,
+        "ratio": 1.9536,
+        "decision": 4,
+        "top": 2,
+        "score": 0.692
+      },
+      "firstNamed": {
+        "window": 17,
+        "ratio": 5.3858,
+        "decision": 2,
+        "top": 2,
+        "score": 0.987
+      }
+    },
+    "Statistical": {
+      "first": {
+        "window": 12,
+        "ratio": 1.9916,
+        "decision": 4,
+        "top": 2,
+        "score": 0.692
+      },
+      "firstNamed": {
+        "window": 17,
+        "ratio": 6.5535,
+        "decision": 2,
+        "top": 2,
+        "score": 0.987
+      }
+    },
+    "Isolation Forest": {
+      "first": {
+        "window": 19,
+        "ratio": 1.0022,
+        "decision": 2,
+        "top": 2,
+        "score": 0.978
+      },
+      "firstNamed": {
+        "window": 19,
+        "ratio": 1.0022,
+        "decision": 2,
+        "top": 2,
+        "score": 0.978
+      }
+    }
+  },
+  "checkedAlertWindowsAcrossDetectors": 21374,
+  "serializationViolations": 0
+}
